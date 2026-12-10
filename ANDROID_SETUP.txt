@@ -1,0 +1,28 @@
+Mazescape: Gates of Mist / 迷宫探险：迷雾之门
+
+Android application ID: com.wuzishenghk.mazescape
+Firebase display name to create: Mazescape (cloud project not created yet)
+Version: 0.1.0 (version code 1)
+Orientation: landscape, both directions
+Backend: IL2CPP; architecture: ARM64
+App Bundle enabled in this editor's local build settings.
+
+Remaining setup
+1. Install Android Build Support, Android SDK & NDK Tools, and OpenJDK
+   for Unity 6000.3.13f1 using Unity Hub. This editor currently lacks Android support.
+2. Create your Firebase project and register Android application
+   com.wuzishenghk.mazescape. Enable Authentication > Google and set support email.
+3. Register signing certificate fingerprints. Local/debug and Google Play app-signing
+   certificates differ. Register the certificate used by each test distribution.
+4. Download the updated google-services.json to Assets/google-services.json.
+5. Integrate Firebase Authentication SDK and Google sign-in plugin, then wire real
+   credentials to LoginScreen. Current Google and X buttons remain placeholders.
+   Guide: https://firebase.google.com/docs/auth/unity/google-signin
+6. Add touch movement, attack and dash controls before phone gameplay testing.
+7. Configure an upload signing key privately, build a signed AAB, and test through
+   Google Play internal testing. Never commit signing keys/passwords or service-account keys.
+8. Validate successful sign-in, cancellation, offline failure, sign-out and restart
+   on a real Android device. Cloud saves are not implemented by authentication alone.
+
+No Firebase project, OAuth credentials, signing key or Android build was created
+by this configuration step. No release has been uploaded to Google Play.

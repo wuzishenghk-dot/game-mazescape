@@ -144,6 +144,10 @@ InitTestScene*.unity*
 *.mdb.meta
 
 # Local secrets and operating system files
+*.keystore
+*.jks
+*.keystore.meta
+*.jks.meta
 .env
 .env.*
 !.env.example

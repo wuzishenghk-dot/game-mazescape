@@ -68,7 +68,7 @@ namespace MazeGame
             float left = (width - 880) / 2, top = (height - 540) / 2;
             LoginLabel(new Rect(left, top + 10, 430, 30), "M A Z E S C A P E", 18, LoginGold);
             LoginLabel(new Rect(left, top + 49, 430, 72), "迷宫探险", 48, new Color(.94f, .91f, .83f));
-            LoginLabel(new Rect(left, top + 126, 430, 34), "穿越迷雾，找到属于你的出口。", 17, new Color(.59f, .66f, .73f));
+            LoginLabel(new Rect(left, top + 126, 430, 34), "迷雾之门 · Gates of Mist", 17, new Color(.59f, .66f, .73f));
             // Portal behind the existing four adventurers.
             for (int i = 0; i < 5; i++)
             {
