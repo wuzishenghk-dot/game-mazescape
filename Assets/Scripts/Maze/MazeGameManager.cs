@@ -45,7 +45,8 @@ namespace MazeGame
             Failed,
             UpgradeChoice,
             Shop,
-            LevelCompleted
+            LevelCompleted,
+            Login
         }
 
         [Header("Settings")]
@@ -192,7 +193,7 @@ namespace MazeGame
         private void Start()
         {
             StartLevel(currentLevel);
-            ShowMainMenu();
+            ShowLogin();
         }
 
         private void Update()
@@ -545,6 +546,8 @@ namespace MazeGame
             Matrix4x4 previous = GUI.matrix;
             GUI.matrix = Matrix4x4.TRS(Vector3.zero, Quaternion.identity, new Vector3(scale, scale, 1));
             float width = Screen.width / scale, height = Screen.height / scale;
+            if (CurrentState == GameState.Login) { DrawLogin(width, height); GUI.matrix = previous; return; }
+            if (CurrentState == GameState.MainMenu && GUI.Button(new Rect(width - 190, 20, 170, 36), "游客 · 返回登录", _btnStyle)) ShowLogin();
             if(CurrentState==GameState.UpgradeChoice||CurrentState==GameState.Shop){DrawProgression(width,height);GUI.matrix=previous;return;}
             if (CurrentState != GameState.MainMenu)
             {
